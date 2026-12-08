@@ -1,0 +1,1788 @@
+{
+  "SaveName": "Opening Night - A Broadway Campaign",
+  "GameMode": "Opening Night - A Broadway Campaign",
+  "Date": "",
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "Table_RPG",
+  "Sky": "Sky_Museum",
+  "Note": "",
+  "Rules": "",
+  "XmlUI": "",
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "ObjectStates": [
+    {
+      "GUID": "71a940",
+      "Name": "Bag",
+      "Transform": {
+        "posX": -16,
+        "posY": 1.5,
+        "posZ": 14,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Chapter 1: The Open Call",
+      "ColorDiffuse": {
+        "r": 0.6,
+        "g": 0.1,
+        "b": 0.15
+      },
+      "ContainedObjects": [
+        {
+          "GUID": "377a89",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 12.0,
+            "scaleY": 1,
+            "scaleZ": 9.0
+          },
+          "Nickname": "The Rattlecask Cellar",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-rattlecask-cellar.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
+        },
+        {
+          "GUID": "fa29da",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Pip Fennimore",
+          "Description": "Gnome owner of the Rattlecask.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-pip-fennimore.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "c904b1",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Odessa Vane",
+          "Description": "Half-elf composer of The Clockwork Nightingale.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-odessa-vane.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "2e8a9c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Giant Rat 1",
+          "Description": "Stats from SRD 5.1. AC 12, HP 7, Spd 30. Bite +4, 1d4+2 piercing. Pack Tactics. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-giant-rat-1.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "bff802",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Giant Rat 2",
+          "Description": "Stats from SRD 5.1. AC 12, HP 7, Spd 30. Bite +4, 1d4+2 piercing. Pack Tactics. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-giant-rat-2.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "5daab9",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Giant Rat 3",
+          "Description": "Stats from SRD 5.1. AC 12, HP 7, Spd 30. Bite +4, 1d4+2 piercing. Pack Tactics. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-giant-rat-3.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "e4e99c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Giant Rat 4",
+          "Description": "Stats from SRD 5.1. AC 12, HP 7, Spd 30. Bite +4, 1d4+2 piercing. Pack Tactics. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-giant-rat-4.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "996070",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Swarm of Rats",
+          "Description": "Stats from SRD 5.1. AC 10, HP 24, Spd 30. Bites +2, 2d6 piercing (1d6 at half HP). Swarm. CR 1/4",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-swarm-of-rats.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "ffe41f",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Wick (Bandit)",
+          "Description": "Stats from SRD 5.1. AC 12, HP 11. Scimitar +3, 1d6+1. Light crossbow +3, 1d8+1. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-wick-bandit.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "601e6a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Tallow (Bandit)",
+          "Description": "Stats from SRD 5.1. AC 12, HP 11. Scimitar +3, 1d6+1. Light crossbow +3, 1d8+1. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-tallow-bandit.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "935c42",
+      "Name": "Bag",
+      "Transform": {
+        "posX": -8,
+        "posY": 1.5,
+        "posZ": 14,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Chapter 2: Money Talks",
+      "ColorDiffuse": {
+        "r": 0.6,
+        "g": 0.1,
+        "b": 0.15
+      },
+      "ContainedObjects": [
+        {
+          "GUID": "264ba5",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 14.0,
+            "scaleY": 1,
+            "scaleZ": 10.0
+          },
+          "Nickname": "Brasswing Spire Gala",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-brasswing-spire-gala.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
+        },
+        {
+          "GUID": "db9019",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Lady Aurelia Brasswing",
+          "Description": "Young brass dragon in disguise. Do not fight. AC 17, HP 110, CR 6.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-lady-aurelia-brasswing.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "6d4c2b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Velvet Jack Rourke",
+          "Description": "Racketeer backer.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-velvet-jack-rourke.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "ebab6b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Bertie Rourke",
+          "Description": "Jack's nephew. Can't sing.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-bertie-rourke.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "175561",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Vesper Crane",
+          "Description": "Stats from SRD 5.1. Social only this chapter. AC 12 (15 mage armor), HP 40. 9th-level wizard: fireball, counterspell, greater invisibility, suggestion, misty step, shield. CR 6",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-vesper-crane.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "c0f807",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Crane's Thug",
+          "Description": "Stats from SRD 5.1. AC 11, HP 32. Two mace attacks +4, 1d6+2. Pack Tactics. CR 1/2",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-crane-s-thug.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "ab9377",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Thief 1 (Bandit)",
+          "Description": "Stats from SRD 5.1. AC 12, HP 11. Scimitar +3, 1d6+1. Light crossbow +3, 1d8+1. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-thief-1-bandit.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "027649",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Thief 2 (Bandit)",
+          "Description": "Stats from SRD 5.1. AC 12, HP 11. Scimitar +3, 1d6+1. Light crossbow +3, 1d8+1. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-thief-2-bandit.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "927612",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Thief 3 (Bandit)",
+          "Description": "Stats from SRD 5.1. AC 12, HP 11. Scimitar +3, 1d6+1. Light crossbow +3, 1d8+1. CR 1/8",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-thief-3-bandit.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "1fe597",
+      "Name": "Bag",
+      "Transform": {
+        "posX": 0,
+        "posY": 1.5,
+        "posZ": 14,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Chapter 3: Out of Town",
+      "ColorDiffuse": {
+        "r": 0.6,
+        "g": 0.1,
+        "b": 0.15
+      },
+      "ContainedObjects": [
+        {
+          "GUID": "ffaf22",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 13.0,
+            "scaleY": 1,
+            "scaleZ": 11.0
+          },
+          "Nickname": "The Gilded Lantern",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-gilded-lantern.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
+        },
+        {
+          "GUID": "1b370a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Mother Hesper",
+          "Description": "Caretaker of the Gilded Lantern.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-mother-hesper.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "d4d5fa",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Ellery Thorne (Ghost)",
+          "Description": "Stats from SRD 5.1. AC 11, HP 45. Withering Touch +5, 4d6+3 necrotic. Horrifying Visage, Possession, Etherealness. CR 4",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-ellery-thorne-ghost.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "edb2a2",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Specter 1",
+          "Description": "Stats from SRD 5.1. AC 12, HP 22, fly 50. Life Drain +4, 3d6 necrotic, max HP reduced. Incorporeal. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-specter-1.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "a9893b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Specter 2",
+          "Description": "Stats from SRD 5.1. AC 12, HP 22, fly 50. Life Drain +4, 3d6 necrotic, max HP reduced. Incorporeal. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-specter-2.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "59a635",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Flying Sword 1",
+          "Description": "Stats from SRD 5.1. AC 17, HP 17, fly 50. Longsword +3, 1d8+1. Antimagic susceptible. CR 1/4",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-flying-sword-1.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "672e2e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Flying Sword 2",
+          "Description": "Stats from SRD 5.1. AC 17, HP 17, fly 50. Longsword +3, 1d8+1. Antimagic susceptible. CR 1/4",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-flying-sword-2.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "f8b2f9",
+      "Name": "Bag",
+      "Transform": {
+        "posX": 8,
+        "posY": 1.5,
+        "posZ": 14,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Chapter 4: Marquee Wars",
+      "ColorDiffuse": {
+        "r": 0.6,
+        "g": 0.1,
+        "b": 0.15
+      },
+      "ContainedObjects": [
+        {
+          "GUID": "e94b6b",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 15.0,
+            "scaleY": 1,
+            "scaleZ": 8.0
+          },
+          "Nickname": "Rooftops of Broadway",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-rooftops-of-broadway.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
+        },
+        {
+          "GUID": "ea2d73",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Hollis Belvedere",
+          "Description": "Owner of the Belvedere Theater.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-hollis-belvedere.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "c1b1d9",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Teodor Marsh",
+          "Description": "The troupe's lead actor.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-teodor-marsh.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "d87426",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Rosie Thatch",
+          "Description": "Stats from SRD 5.1. AC 15, HP 65. Two scimitar +5 (1d6+3) and one dagger +5 (1d4+3). Parry. CR 2",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-rosie-thatch.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "1de43c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Rosie's Thug 1",
+          "Description": "Stats from SRD 5.1. AC 11, HP 32. Two mace attacks +4, 1d6+2. Pack Tactics. CR 1/2",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-rosie-s-thug-1.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "d1fa37",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Rosie's Thug 2",
+          "Description": "Stats from SRD 5.1. AC 11, HP 32. Two mace attacks +4, 1d6+2. Pack Tactics. CR 1/2",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-rosie-s-thug-2.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "afe22b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Crane's Spy",
+          "Description": "Stats from SRD 5.1. AC 12, HP 27. Two shortsword +4, 1d6+2. Cunning Action, Sneak Attack 2d6. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-crane-s-spy.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "20df12",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Pickwick (Imp)",
+          "Description": "Stats from SRD 5.1. AC 13, HP 10, fly 40. Sting +5, 1d4+3 + 3d6 poison (DC 11 Con half). Invisibility, shapechanger. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-pickwick-imp.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "5b51e6",
+      "Name": "Bag",
+      "Transform": {
+        "posX": 16,
+        "posY": 1.5,
+        "posZ": 14,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Chapter 5: Opening Night",
+      "ColorDiffuse": {
+        "r": 0.6,
+        "g": 0.1,
+        "b": 0.15
+      },
+      "ContainedObjects": [
+        {
+          "GUID": "8b4852",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 15.0,
+            "scaleY": 1,
+            "scaleZ": 12.0
+          },
+          "Nickname": "The Belvedere Theater",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-belvedere-theater.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
+        },
+        {
+          "GUID": "5ea2fc",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Vesper Crane",
+          "Description": "Stats from SRD 5.1. AC 12 (15 mage armor), HP 40. 9th-level wizard: fireball, counterspell, greater invisibility, suggestion, misty step, shield. CR 6",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-vesper-crane.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "0ffc14",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "False Teodor (Doppelganger)",
+          "Description": "Stats from SRD 5.1. AC 14, HP 52. Two slams +6, 1d6+4. Surprise Attack +3d6, Read Thoughts, shapechanger. CR 3",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-false-teodor-doppelganger.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "1bbe71",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Stage Knight 1",
+          "Description": "Stats from SRD 5.1. Animated Armor. AC 18, HP 33. Two slams +4, 1d6+2. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-stage-knight-1.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "eb003c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Stage Knight 2",
+          "Description": "Stats from SRD 5.1. Animated Armor. AC 18, HP 33. Two slams +4, 1d6+2. CR 1",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-stage-knight-2.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "488fe9",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Silver Overture",
+          "Description": "Stats from SRD 5.1. Music box. AC 15, HP 20, immune psychic and poison. Break it to free the voices.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-silver-overture.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "0ed7ea",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Ambrose Quill",
+          "Description": "The critic.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-ambrose-quill.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        {
+          "GUID": "423049",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 0.35,
+            "scaleY": 1,
+            "scaleZ": 0.35
+          },
+          "Nickname": "Teodor Marsh",
+          "Description": "The real lead, locked in a trunk.",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-teodor-marsh.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomToken": {
+              "Thickness": 0.2,
+              "MergeDistancePixels": 15.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "5049e3",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3,
+        "posY": 1.5,
+        "posZ": -12,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 0.35,
+        "scaleY": 1,
+        "scaleZ": 0.35
+      },
+      "Nickname": "Hero 1",
+      "Description": "Rename me to your character.",
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-hero-1.png",
+        "ImageSecondaryURL": "",
+        "WidthScale": 0,
+        "CustomToken": {
+          "Thickness": 0.2,
+          "MergeDistancePixels": 15.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "6c63c6",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0,
+        "posY": 1.5,
+        "posZ": -12,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 0.35,
+        "scaleY": 1,
+        "scaleZ": 0.35
+      },
+      "Nickname": "Hero 2",
+      "Description": "Rename me to your character.",
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-hero-2.png",
+        "ImageSecondaryURL": "",
+        "WidthScale": 0,
+        "CustomToken": {
+          "Thickness": 0.2,
+          "MergeDistancePixels": 15.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "38c838",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3,
+        "posY": 1.5,
+        "posZ": -12,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 0.35,
+        "scaleY": 1,
+        "scaleZ": 0.35
+      },
+      "Nickname": "Hero 3",
+      "Description": "Rename me to your character.",
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-hero-3.png",
+        "ImageSecondaryURL": "",
+        "WidthScale": 0,
+        "CustomToken": {
+          "Thickness": 0.2,
+          "MergeDistancePixels": 15.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "81f9e7",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 6,
+        "posY": 1.5,
+        "posZ": -12,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 0.35,
+        "scaleY": 1,
+        "scaleZ": 0.35
+      },
+      "Nickname": "Hero 4",
+      "Description": "Rename me to your character.",
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/token-hero-4.png",
+        "ImageSecondaryURL": "",
+        "WidthScale": 0,
+        "CustomToken": {
+          "Thickness": 0.2,
+          "MergeDistancePixels": 15.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "12362e",
+      "Name": "Counter",
+      "Transform": {
+        "posX": 24,
+        "posY": 1.5,
+        "posZ": 6,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "BUZZ",
+      "Counter": {
+        "value": 0
+      }
+    },
+    {
+      "GUID": "a98bf9",
+      "Name": "Counter",
+      "Transform": {
+        "posX": 24,
+        "posY": 1.5,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "BACKING",
+      "Counter": {
+        "value": 0
+      }
+    },
+    {
+      "GUID": "5af8bb",
+      "Name": "Counter",
+      "Transform": {
+        "posX": 24,
+        "posY": 1.5,
+        "posZ": -6,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "QUALITY",
+      "Counter": {
+        "value": 0
+      }
+    },
+    {
+      "GUID": "352c72",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": 10,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d4",
+      "ContainedObjects": [
+        {
+          "GUID": "d39342",
+          "Name": "Die_4",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "8e7f7f",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": 6,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d6",
+      "ContainedObjects": [
+        {
+          "GUID": "c07a79",
+          "Name": "Die_6",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "bc7740",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": 2,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d8",
+      "ContainedObjects": [
+        {
+          "GUID": "a93c02",
+          "Name": "Die_8",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "71fbae",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": -2,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d10",
+      "ContainedObjects": [
+        {
+          "GUID": "f3831d",
+          "Name": "Die_10",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "43b692",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": -6,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d12",
+      "ContainedObjects": [
+        {
+          "GUID": "99f204",
+          "Name": "Die_12",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "2e02c5",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "posX": -24,
+        "posY": 1.5,
+        "posZ": -10,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "d20",
+      "ContainedObjects": [
+        {
+          "GUID": "33f45c",
+          "Name": "Die_20",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "scaleZ": 1
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "fc36da",
+      "Name": "Notecard",
+      "Transform": {
+        "posX": 0,
+        "posY": 1.5,
+        "posZ": -4,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "START HERE",
+      "Description": "DM: open the Notebook (top menu) and read 'Start Here (DM)'. Each chapter's map and tokens are in the red bags."
+    }
+  ],
+  "TabStates": {
+    "0": {
+      "title": "Start Here (DM)",
+      "body": "An original D&D 5e campaign for 4 players, levels 1 to 5, in five chapters (about 5 to 8 sessions).\n\nTHE PITCH: The heroes are the scrappy crew behind \"The Clockwork Nightingale,\" a new musical by the brilliant, broke composer Odessa Vane. Their goal: open it on Broadway, the glittering theater street of the gaslight city of Calloway, before the season ends.\n\nTHE VILLAIN: Vesper Crane, the most powerful producer on Broadway. Thirty years ago she made a pact with a devil. Her shows never flop, but only because she feeds them stolen talent. Her cursed music box, the Silver Overture, traps the voices of performers she ruins. Odessa's show is good enough to threaten her, so Crane wants it stolen, wrecked, or swallowed whole.\n\nHOW TO RUN IT\n- Level up at the end of each chapter (milestone leveling). The finale is played at level 5.\n- Track three numbers on the counters by the table: BUZZ (how much the city is talking), BACKING (money and allies, needed to book a theater), and QUALITY (how good the show actually is). All start at 0.\n- Each chapter's map and tokens are in its own bag. Pull out the bag for the chapter you're running.\n- Monster stats on token descriptions are short summaries from the free 5e System Reference Document (SRD 5.1). Look up the full stat block there if you need it.\n- Hover over any token to see its notes.",
+      "id": 0,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "1": {
+      "title": "Show Rules (Players)",
+      "body": "THE SHOW TRACKERS\n- BUZZ: what Calloway is saying about your show. Earned by great performances, stunts, and gossip.\n- BACKING: money, investors and favors. You need BACKING 5 to book a Broadway theater.\n- QUALITY: how good the show is. Earned by fixing the script, the songs, and the cast.\n\nPERFORMANCE SCENES\nWhen the troupe performs, each hero makes one check. Performance always works, but any skill works if you describe how it helps the show:\n- Acrobatics or Athletics: a stunt, a lift, a fight scene.\n- Arcana: illusions, lighting, stage magic.\n- Sleight of Hand: quick costume changes, prop tricks.\n- Deception: covering a flubbed line so no one notices.\n- Persuasion or Intimidation: working the crowd, handling a heckler.\n- Medicine: keeping a sick lead on their feet.\nEach success adds 1 BUZZ. A roll of 5 or more over the DC adds 2. A natural 1 means something goes wrong on stage, and the DM decides what.",
+      "id": 1,
+      "color": "Grey",
+      "visibleColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5
+      }
+    },
+    "2": {
+      "title": "Chapter 1: The Open Call (Level 1)",
+      "body": "SUMMARY: The troupe gets one shot, a showcase night at a dive theater, and someone has stolen the score.\n\nOPENING: The Rattlecask is a cramped, beer-soaked theater on Mulberry Lane, run by Pip Fennimore (gnome, owner, soft-hearted gambler). Pip owes Odessa a favor and has given the troupe tonight's late slot. Two hours before curtain, Odessa bursts in. Her only copy of the score is gone, and the cellar door is hanging open. The rats down there have been bold lately. Pip mutters that someone has been leaving food out for them.\n\nTHE CELLAR (map: The Rattlecask Cellar)\n- Stairs and Prop Storage: crates of old scenery. A DC 12 Investigation check finds bootprints too clean for a stagehand and a dropped gilt calling card with a curly V on it.\n- Costume Room: 2 Giant Rats nest in a trunk of moth-eaten gowns. Anyone searching the costumes finds a feathered hat that grants advantage on one Performance check tonight.\n- Boiler Room: hot and loud. 2 Giant Rats plus a Swarm of Rats. The boiler vents scalding steam: 1d6 fire damage to anyone ending a turn next to it.\n- Rat Warren: a broken-through wall into an old tunnel. 2 Bandits (Crane's goons, Wick and Tallow) are waiting here to burn the score. If both drop below half HP, they surrender and sell out their boss, \"the lady with the silver box.\"\n\nTHE SHOWCASE: With the score back, run a Performance Scene at DC 12. Pip's regulars are a rough crowd, so a heckler can be handled with Intimidation or Persuasion.\n\nENDING: Whatever the result, a sharp-dressed elf named Linden Ashe (talent scout) slips the troupe a gold-edged invitation: \"Lady Brasswing's gala, Friday. Bring the composer. Bring a story.\" If BUZZ is 3 or more, Linden also hands over a 50 gp \"travel allowance\" (+1 BACKING).\nLEVEL UP to 2.",
+      "id": 2,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "3": {
+      "title": "Chapter 2: Money Talks (Level 2)",
+      "body": "SUMMARY: A gala full of rich backers, a villain with a contract, and a robbery the troupe gets blamed for.\n\nBRASSWING SPIRE (map: Brasswing Spire Gala): a tower-top mansion with a glass ballroom. The hostess, Lady Aurelia Brasswing, is secretly a young brass dragon in human form. She hoards conversation the way other dragons hoard gold.\n\nTHE BACKERS (each one won is +2 BACKING)\n- LADY AURELIA: she invests in anyone who tells her a story she hasn't heard. Run it as a contest: a Persuasion or Performance check against her Insight (+4). A true, personal story gets advantage. A DC 15 Insight check spots the gold flecks in her eyes and the scorch marks on her fan.\n- \"VELVET\" JACK ROURKE: a smiling racketeer who'll back the show if they cast his nephew Bertie in the chorus. Bertie is terrible, but he's honest, and he becomes a loyal ally later. Accepting costs 1 QUALITY.\n- VESPER CRANE: she offers to \"adopt\" the show: +3 BACKING on the spot, if Odessa signs. The fine print (DC 14 Investigation) gives Crane the rights to every voice that sings it. A DC 13 Insight check catches a whiff of sulfur on the paper. If they sign, run Chapter 5 with Crane holding the contract over them. Burning it during the finale cancels it.\n\nTHE ROBBERY: Halfway through the night, the lights go out. Crane's hired thieves (1 Thug and 3 Bandits) crack the Gallery and grab Lady Aurelia's prized possession, a jeweled music stand. They plant one of Odessa's song sheets at the scene. Chase or fight them through the Kitchen and down the Service Stair.\n- Catch them: Lady Aurelia backs the show (+2 BACKING, if she hasn't already), and the troupe gets the gossip pages (+2 BUZZ).\n- Lose them: a DC 15 Persuasion or Investigation check is needed to clear the troupe's name. If that fails, Lady Aurelia withholds her backing until Chapter 4.\n\nCLUE: The Thug carries a note in Crane's hand: \"Port Brannick. The Lantern. Make sure the ghost keeps the doors shut.\"\nLEVEL UP to 3.",
+      "id": 3,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "4": {
+      "title": "Chapter 3: Out of Town (Level 3)",
+      "body": "SUMMARY: The out-of-town tryout at a haunted playhouse, a broken second act, and a ghost who knows Crane's secret.\n\nPORT BRANNICK: a foggy harbor town where shows go to be tested. The troupe has rented the Gilded Lantern, a gorgeous old playhouse that nobody has played in for thirty years. The caretaker, Mother Hesper (old human, sharp-tongued), warns them: \"Lights go out at midnight. Stay out of the office.\"\n\nTHE PROBLEM: Act Two of the Clockwork Nightingale doesn't work, and everyone knows it. Odessa is stuck.\n\nTHE HAUNTING (map: The Gilded Lantern)\n- Each night the troupe rehearses, something goes wrong: sandbags drop, the curtain catches fire, a voice sings from the empty house.\n- Prop Loft: 2 Flying Swords (old stage props) attack anyone who climbs up.\n- House Seating: 2 Specters rise at midnight. They were singers, their voices stolen by the Silver Overture. They can be calmed for good with a DC 13 Performance check that sings one of their old songs (found in the Dressing Rooms).\n- Playwright's Office: home of the Ghost of Ellery Thorne. Thirty years ago he wrote the Lantern's greatest play. Crane stole it, took his voice, and he died here of heartbreak. He's hostile at first. Calming the Specters, or a DC 15 Persuasion check, gets him talking.\n\nTHE DEAL: Ellery will fix Act Two if the troupe promises to put his name in the program and expose Crane. If they agree, +3 QUALITY. He also tells them: \"The Silver Overture is a music box. Break it, and every voice inside goes home. Without it she is only a woman with a checkbook.\"\n\nTHE TRYOUT: Run a Performance Scene at DC 13. The Port Brannick Courier reviews it: +1 BUZZ if half or more of the checks succeed.\nLEVEL UP to 4.",
+      "id": 4,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "5": {
+      "title": "Chapter 4: Marquee Wars (Level 4)",
+      "body": "SUMMARY: Back in Calloway, the fight for a Broadway theater turns into a brawl across the rooftops.\n\nTHE BELVEDERE: The only free Broadway theater this season belongs to old Mr. Hollis Belvedere (human, 80s, misses the glory days). He'll lease it to whoever shows up with BACKING 5 by Sunday. If the troupe is short, he'll accept a favor instead: \"Get my billboard back up. Crane's people keep painting over it.\"\n\nCRANE'S MOVE: Crane hires Rosie Thatch (Bandit Captain) and her crew to wreck the troupe's posters, paint \"FLOP\" on their billboard, and kidnap their lead actor, Teodor Marsh, the night before the lease is signed.\n\nROOFTOPS OF BROADWAY (map: Rooftops of Broadway)\n- Billboard Roof: Rosie's crew (2 Thugs) are repainting the billboard. Teodor is tied up behind the water tower.\n- Water Tower Roof: Rosie fights here. Knocking the water tower over (DC 15 Strength check, or 15 damage to the legs) floods the roof. Everyone there makes a DC 13 Dexterity save or falls prone.\n- Fire Escape Alley: a Spy tries to escape with Teodor's contract.\n- Pickwick, Crane's Imp familiar, watches everything while invisible. Catching him (he flees at half HP) gets a lot out of him, in exchange for a box of sugared figs.\n\nWHAT THEY LEARN: Crane plans to swap Teodor with a shapechanger on opening night, have the fake ruin the show on stage, and take Odessa's voice with the Silver Overture during the final song.\n\nENDING: Save Teodor and get the billboard back up (+2 BUZZ), and hand Hollis the BACKING (or the favor) to win the Belvedere. If they somehow fail, Hollis still gives them the theater. He hates Crane more than he loves money.\nLEVEL UP to 5.",
+      "id": 5,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "6": {
+      "title": "Chapter 5: Opening Night (Level 5)",
+      "body": "SUMMARY: The show must go on while the heroes stop Crane backstage, at the same time.\n\nBEFORE THE CURTAIN: Give each player one rehearsal scene: a final fix, a nervous cast member, a broken prop. Each scene that goes well is +1 QUALITY (maximum +3).\n\nTHE BELVEDERE (map: The Belvedere Theater)\n- Lobby: Ambrose Quill, the most feared critic on Broadway, arrives. He's fair, honest and hard to impress.\n- Green Room: the real Teodor is locked in a costume trunk. The Doppelganger is wearing his face on stage.\n- Stage, Wings, Orchestra Pit: where the show happens.\n- Fly Gallery: Crane hides above the stage with the Silver Overture, guarded by 2 Animated Armors (old stage knights).\n\nTHE SHOW RUNS IN ACTS: The fight and the show run at the same time. Every 3 rounds of combat is one \"act\" of the show: Act One, Intermission, Act Two, Finale. At the start of each act, each hero who is on stage (or covering from the wings) makes one Performance Scene check at DC 14. Heroes fighting backstage can't help, so the players have to decide who goes where. Bertie (if cast) and Teodor (if rescued) each count as one automatic success per act.\n\nTHE SILVER OVERTURE: AC 15, 20 HP, immune to psychic and poison damage. Breaking it frees every stolen voice. The Specters' songs fill the theater, Crane loses her spells of 4th level and higher, and she takes disadvantage on attacks. If the troupe signed her contract in Chapter 2, burning it during this fight also frees Odessa from it.\n\nCRANE'S TACTICS: She opens with invisibility and suggestion (\"You'd be so much happier in the audience\"). She saves fireball for when heroes bunch up in the fly gallery. Below 15 HP she tries to flee with the box.\n\nTHE REVIEW: Add up BUZZ + QUALITY + successes in the finale.\n- 22 or more: SMASH HIT. Quill's review reads \"Calloway has a new Nightingale.\" Sold out for a year.\n- 15 to 21: A SOLID RUN. Good notices, a healthy season, and a chance at a sequel.\n- 14 or less: CLOSED IN A WEEK. But Crane is ruined, the voices are free, and Odessa smiles: \"Next season.\"\n\nAFTERWARD: Ellery Thorne's name goes in the program. If Crane survives, the Calloway Watch arrests her for fraud. Her devil may come looking for a new partner, which is a hook for your next campaign.",
+      "id": 6,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "7": {
+      "title": "Cast of Characters (DM)",
+      "body": "- Odessa Vane: half-elf composer, brilliant, broke, can't say no to a dare.\n- Pip Fennimore: gnome, owner of the Rattlecask, owes everyone money.\n- Wick and Tallow: Crane's cheapest goons, cowards who talk easily.\n- Linden Ashe: elf talent scout who works for Lady Aurelia.\n- Lady Aurelia Brasswing: young brass dragon in disguise, gossip-loving patron. Do not let the party fight her (CR 6, AC 17, 110 HP).\n- \"Velvet\" Jack Rourke: racketeer with a heart of gold-plated tin.\n- Bertie Rourke: Jack's nephew, can't sing, never gives up.\n- Vesper Crane: Broadway's queen producer, devil-bound. Uses the Mage stat block.\n- Mother Hesper: caretaker of the Gilded Lantern.\n- Ellery Thorne: ghost of the playwright Crane robbed.\n- Hollis Belvedere: owner of the Belvedere Theater.\n- Teodor Marsh: the troupe's lead actor, vain but brave.\n- Rosie Thatch: Crane's hired muscle, a pro who respects a good fight.\n- Pickwick: Crane's imp familiar, will betray anyone for sweets.\n- Ambrose Quill: the critic.",
+      "id": 7,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    },
+    "8": {
+      "title": "Credits",
+      "body": "This work includes material taken from the System Reference Document 5.1 (\"SRD 5.1\") by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.\nStory, characters, setting and maps are original to this campaign.",
+      "id": 8,
+      "color": "Black",
+      "visibleColor": {
+        "r": 0.25,
+        "g": 0.25,
+        "b": 0.25
+      }
+    }
+  },
+  "VersionNumber": ""
+}
