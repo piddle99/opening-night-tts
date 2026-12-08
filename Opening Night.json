@@ -13,7 +13,7 @@
   "LuaScriptState": "",
   "ObjectStates": [
     {
-      "GUID": "71a940",
+      "GUID": "675b1d",
       "Name": "Bag",
       "Transform": {
         "posX": -16,
@@ -34,7 +34,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "377a89",
+          "GUID": "53dd29",
           "Name": "Custom_Tile",
           "Transform": {
             "posX": 0.0,
@@ -61,7 +61,7 @@
           }
         },
         {
-          "GUID": "fa29da",
+          "GUID": "5253a0",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -89,7 +89,7 @@
           }
         },
         {
-          "GUID": "c904b1",
+          "GUID": "e6b790",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -117,7 +117,7 @@
           }
         },
         {
-          "GUID": "2e8a9c",
+          "GUID": "64b4fc",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -145,7 +145,7 @@
           }
         },
         {
-          "GUID": "bff802",
+          "GUID": "91c72e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -173,7 +173,7 @@
           }
         },
         {
-          "GUID": "5daab9",
+          "GUID": "357991",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -201,7 +201,7 @@
           }
         },
         {
-          "GUID": "e4e99c",
+          "GUID": "2f10c9",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -229,7 +229,7 @@
           }
         },
         {
-          "GUID": "996070",
+          "GUID": "c09941",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -257,7 +257,7 @@
           }
         },
         {
-          "GUID": "ffe41f",
+          "GUID": "170c29",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -285,7 +285,7 @@
           }
         },
         {
-          "GUID": "601e6a",
+          "GUID": "bc506a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "GUID": "935c42",
+      "GUID": "74162c",
       "Name": "Bag",
       "Transform": {
         "posX": -8,
@@ -336,7 +336,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "264ba5",
+          "GUID": "48b21d",
           "Name": "Custom_Tile",
           "Transform": {
             "posX": 0.0,
@@ -363,7 +363,7 @@
           }
         },
         {
-          "GUID": "db9019",
+          "GUID": "c5480d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -391,7 +391,7 @@
           }
         },
         {
-          "GUID": "6d4c2b",
+          "GUID": "3688e4",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -419,7 +419,7 @@
           }
         },
         {
-          "GUID": "ebab6b",
+          "GUID": "4e470a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -447,7 +447,7 @@
           }
         },
         {
-          "GUID": "175561",
+          "GUID": "708119",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -475,7 +475,7 @@
           }
         },
         {
-          "GUID": "c0f807",
+          "GUID": "cc74a5",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -503,7 +503,7 @@
           }
         },
         {
-          "GUID": "ab9377",
+          "GUID": "f57316",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -531,7 +531,7 @@
           }
         },
         {
-          "GUID": "027649",
+          "GUID": "33f8d5",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -559,7 +559,7 @@
           }
         },
         {
-          "GUID": "927612",
+          "GUID": "81237b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -589,7 +589,7 @@
       ]
     },
     {
-      "GUID": "1fe597",
+      "GUID": "bf89aa",
       "Name": "Bag",
       "Transform": {
         "posX": 0,
@@ -610,7 +610,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "ffaf22",
+          "GUID": "a7c18c",
           "Name": "Custom_Tile",
           "Transform": {
             "posX": 0.0,
@@ -637,7 +637,7 @@
           }
         },
         {
-          "GUID": "1b370a",
+          "GUID": "d9998b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -665,7 +665,7 @@
           }
         },
         {
-          "GUID": "d4d5fa",
+          "GUID": "2893be",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -693,7 +693,7 @@
           }
         },
         {
-          "GUID": "edb2a2",
+          "GUID": "481186",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -721,7 +721,7 @@
           }
         },
         {
-          "GUID": "a9893b",
+          "GUID": "a8fd58",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -749,7 +749,7 @@
           }
         },
         {
-          "GUID": "59a635",
+          "GUID": "1aad15",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -777,7 +777,7 @@
           }
         },
         {
-          "GUID": "672e2e",
+          "GUID": "6f3462",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -807,7 +807,7 @@
       ]
     },
     {
-      "GUID": "f8b2f9",
+      "GUID": "e0a143",
       "Name": "Bag",
       "Transform": {
         "posX": 8,
@@ -828,7 +828,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "e94b6b",
+          "GUID": "cda1c8",
           "Name": "Custom_Tile",
           "Transform": {
             "posX": 0.0,
@@ -855,7 +855,7 @@
           }
         },
         {
-          "GUID": "ea2d73",
+          "GUID": "1645ef",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -883,7 +883,7 @@
           }
         },
         {
-          "GUID": "c1b1d9",
+          "GUID": "74ef92",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -911,7 +911,7 @@
           }
         },
         {
-          "GUID": "d87426",
+          "GUID": "ae77fa",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -939,7 +939,7 @@
           }
         },
         {
-          "GUID": "1de43c",
+          "GUID": "e60fd6",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -967,7 +967,7 @@
           }
         },
         {
-          "GUID": "d1fa37",
+          "GUID": "a0e64c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -995,7 +995,7 @@
           }
         },
         {
-          "GUID": "afe22b",
+          "GUID": "a8c5fe",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1023,7 +1023,7 @@
           }
         },
         {
-          "GUID": "20df12",
+          "GUID": "17a510",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1053,7 +1053,7 @@
       ]
     },
     {
-      "GUID": "5b51e6",
+      "GUID": "7060e9",
       "Name": "Bag",
       "Transform": {
         "posX": 16,
@@ -1074,7 +1074,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "8b4852",
+          "GUID": "810fda",
           "Name": "Custom_Tile",
           "Transform": {
             "posX": 0.0,
@@ -1101,7 +1101,7 @@
           }
         },
         {
-          "GUID": "5ea2fc",
+          "GUID": "b39ba8",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1129,7 +1129,7 @@
           }
         },
         {
-          "GUID": "0ffc14",
+          "GUID": "4bef75",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1157,7 +1157,7 @@
           }
         },
         {
-          "GUID": "1bbe71",
+          "GUID": "de6670",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1185,7 +1185,7 @@
           }
         },
         {
-          "GUID": "eb003c",
+          "GUID": "f47142",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1213,7 +1213,7 @@
           }
         },
         {
-          "GUID": "488fe9",
+          "GUID": "9f7ddb",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1241,7 +1241,7 @@
           }
         },
         {
-          "GUID": "0ed7ea",
+          "GUID": "91f690",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1269,7 +1269,7 @@
           }
         },
         {
-          "GUID": "423049",
+          "GUID": "d5c5bc",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1299,7 +1299,7 @@
       ]
     },
     {
-      "GUID": "5049e3",
+      "GUID": "275eaf",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3,
@@ -1327,7 +1327,7 @@
       }
     },
     {
-      "GUID": "6c63c6",
+      "GUID": "096e5c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0,
@@ -1355,7 +1355,7 @@
       }
     },
     {
-      "GUID": "38c838",
+      "GUID": "7be171",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3,
@@ -1383,7 +1383,7 @@
       }
     },
     {
-      "GUID": "81f9e7",
+      "GUID": "c50b01",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 6,
@@ -1411,7 +1411,7 @@
       }
     },
     {
-      "GUID": "12362e",
+      "GUID": "3b35f1",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1430,7 +1430,7 @@
       }
     },
     {
-      "GUID": "a98bf9",
+      "GUID": "a6c6f9",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1449,7 +1449,7 @@
       }
     },
     {
-      "GUID": "5af8bb",
+      "GUID": "b0a31a",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1468,7 +1468,7 @@
       }
     },
     {
-      "GUID": "352c72",
+      "GUID": "f762d6",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1484,7 +1484,7 @@
       "Nickname": "d4",
       "ContainedObjects": [
         {
-          "GUID": "d39342",
+          "GUID": "cd5a12",
           "Name": "Die_4",
           "Transform": {
             "posX": 0.0,
@@ -1501,7 +1501,7 @@
       ]
     },
     {
-      "GUID": "8e7f7f",
+      "GUID": "7f2525",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1517,7 +1517,7 @@
       "Nickname": "d6",
       "ContainedObjects": [
         {
-          "GUID": "c07a79",
+          "GUID": "44b1ff",
           "Name": "Die_6",
           "Transform": {
             "posX": 0.0,
@@ -1534,7 +1534,7 @@
       ]
     },
     {
-      "GUID": "bc7740",
+      "GUID": "f26ee5",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1550,7 +1550,7 @@
       "Nickname": "d8",
       "ContainedObjects": [
         {
-          "GUID": "a93c02",
+          "GUID": "2eef37",
           "Name": "Die_8",
           "Transform": {
             "posX": 0.0,
@@ -1567,7 +1567,7 @@
       ]
     },
     {
-      "GUID": "71fbae",
+      "GUID": "32b56c",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1583,7 +1583,7 @@
       "Nickname": "d10",
       "ContainedObjects": [
         {
-          "GUID": "f3831d",
+          "GUID": "17a4ab",
           "Name": "Die_10",
           "Transform": {
             "posX": 0.0,
@@ -1600,7 +1600,7 @@
       ]
     },
     {
-      "GUID": "43b692",
+      "GUID": "66df18",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1616,7 +1616,7 @@
       "Nickname": "d12",
       "ContainedObjects": [
         {
-          "GUID": "99f204",
+          "GUID": "f5dc6d",
           "Name": "Die_12",
           "Transform": {
             "posX": 0.0,
@@ -1633,7 +1633,7 @@
       ]
     },
     {
-      "GUID": "2e02c5",
+      "GUID": "957277",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1649,7 +1649,7 @@
       "Nickname": "d20",
       "ContainedObjects": [
         {
-          "GUID": "33f45c",
+          "GUID": "e0fb70",
           "Name": "Die_20",
           "Transform": {
             "posX": 0.0,
@@ -1666,7 +1666,7 @@
       ]
     },
     {
-      "GUID": "fc36da",
+      "GUID": "1cac64",
       "Name": "Notecard",
       "Transform": {
         "posX": 0,

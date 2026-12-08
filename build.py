@@ -6,54 +6,17 @@ python build.py <base-url>     -> images load from <base-url>/images/... (e.g. a
 import json, random, re, sys, textwrap
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+from maps import MAPS, draw_map
 
 ROOT = Path(__file__).resolve().parent
 IMG = ROOT / "images"
 BASE = sys.argv[1].rstrip("/") if len(sys.argv) > 1 else ROOT.as_uri()
 TITLE = "Opening Night - A Broadway Campaign"
-PX = 70  # pixels per 5-ft square
 
 
 def font(size, bold=False):
     return ImageFont.truetype(f"C:/Windows/Fonts/georgia{'b' if bold else ''}.ttf", size)
 
-
-# --- maps: name -> (squares wide, squares tall, floor colour, rooms (x, y, w, h, label, colour)) ---
-MAPS = {
-    "The Rattlecask Cellar": (24, 18, "#3b3128", [
-        (1, 1, 7, 6, "Stairs & Prop Storage", "#6b5a45"),
-        (9, 1, 7, 6, "Costume Room", "#6a4b5e"),
-        (17, 1, 6, 9, "Boiler Room", "#7a4a35"),
-        (1, 8, 15, 9, "Rat Warren (old tunnel)", "#463c33"),
-        (17, 11, 6, 6, "Collapsed Wall", "#3f362d")]),
-    "Brasswing Spire Gala": (28, 20, "#2d2a3a", [
-        (1, 1, 16, 12, "Glass Ballroom", "#8c7a52"),
-        (18, 1, 9, 6, "Gallery", "#5e4f7a"),
-        (18, 8, 9, 5, "Kitchen", "#5c5c5c"),
-        (1, 14, 16, 5, "Balcony", "#3f5a6b"),
-        (18, 14, 9, 5, "Service Stair", "#4a4a4a")]),
-    "The Gilded Lantern": (26, 22, "#22201f", [
-        (6, 1, 14, 7, "Stage", "#7a5230"),
-        (6, 8, 14, 2, "Orchestra Pit", "#3a2f2a"),
-        (4, 11, 18, 10, "House Seating", "#6b2a2a"),
-        (1, 1, 4, 9, "Dressing Rooms", "#4f4a5e"),
-        (21, 1, 4, 5, "Prop Loft", "#55483a"),
-        (21, 6, 4, 4, "Playwright's Office", "#3d4f45")]),
-    "Rooftops of Broadway": (30, 16, "#1b2230", [
-        (1, 1, 9, 14, "Billboard Roof", "#5a5a66"),
-        (11, 1, 9, 9, "Water Tower Roof", "#4d5560"),
-        (11, 11, 9, 4, "Fire Escape Alley", "#2f2f35"),
-        (21, 1, 8, 14, "Theater Roof", "#5f5868")]),
-    "The Belvedere Theater": (30, 24, "#1f1a1a", [
-        (8, 1, 14, 8, "Stage", "#7a5230"),
-        (2, 1, 5, 8, "Wings (Left)", "#3e3a36"),
-        (23, 1, 5, 8, "Wings (Right)", "#3e3a36"),
-        (8, 9, 14, 2, "Orchestra Pit", "#3a2f2a"),
-        (5, 12, 20, 7, "House Seating", "#7a2424"),
-        (5, 20, 20, 3, "Lobby", "#8c7a52"),
-        (2, 10, 2, 13, "Fly Gallery (above)", "#4a4a5a"),
-        (26, 10, 3, 13, "Green Room", "#3d4f45")]),
-}
 
 SRD = "Stats from SRD 5.1. "
 STATS = {
@@ -119,25 +82,6 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def draw_map(name, w, h, floor, rooms):
-    im = Image.new("RGB", (w * PX, h * PX), floor)
-    d = ImageDraw.Draw(im)
-    for x, y, rw, rh, _, col in rooms:
-        d.rectangle([x * PX, y * PX, (x + rw) * PX, (y + rh) * PX], fill=col)
-    for i in range(0, w * PX, PX):
-        d.line([i, 0, i, h * PX], fill="#141414", width=2)
-    for j in range(0, h * PX, PX):
-        d.line([0, j, w * PX, j], fill="#141414", width=2)
-    for x, y, rw, rh, label, _ in rooms:
-        d.rectangle([x * PX, y * PX, (x + rw) * PX, (y + rh) * PX], outline="#111", width=8)
-        d.text(((x + rw / 2) * PX, (y + rh / 2) * PX), "\n".join(textwrap.wrap(label, 16)), font=font(34, True),
-               fill="#f3ead8", anchor="mm", align="center", stroke_width=3, stroke_fill="#111")
-    d.text((14, 8), name, font=font(28, True), fill="#ffd76a")
-    f = f"map-{slug(name)}.png"
-    im.save(IMG / f)
-    return f
-
-
 def draw_token(name, kind):
     f = f"token-{slug(name)}.png"
     im = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
@@ -188,8 +132,10 @@ def main():
     IMG.mkdir(exist_ok=True)
     objs = []
     for i, (chapter, map_name, cast) in enumerate(CHAPTERS):
-        w, h, floor, rooms = MAPS[map_name]
-        contents = [tile(map_name, draw_map(map_name, w, h, floor, rooms), w, h)]
+        w, h = MAPS[map_name][:2]
+        f = f"map-{slug(map_name)}.png"
+        draw_map(map_name, IMG / f)
+        contents = [tile(map_name, f, w, h)]
         contents += [token(n, k, (SRD if k != "npc" else "") + notes) for n, k, notes in cast]
         objs.append(obj("Bag", -16 + i * 8, 14, Nickname=chapter, ColorDiffuse={"r": 0.6, "g": 0.1, "b": 0.15},
                         ContainedObjects=contents))
