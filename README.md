@@ -12,6 +12,9 @@ An original D&D 5e campaign for 4 players, levels 1 to 5. A scrappy troupe tries
 2. In Tabletop Simulator: Create, then Singleplayer or Multiplayer, then Games, then Save & Load, then Opening Night.
 3. As the DM, sit at the Black seat and open the Notebook to read "Start Here (DM)".
 
+### On a One World table
+Load the One World Revived workshop mod first. Then go to Games, then Save & Load, click the ⋮ on Opening Night, and choose **Additive Load**. The campaign gets added on top of the One World table.
+
 The images have to be online (GitHub) for your friends to see them.
 
 Uses material from SRD 5.1 by Wizards of the Coast LLC (CC-BY-4.0). See Credits in `campaign.md`.
