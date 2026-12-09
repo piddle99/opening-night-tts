@@ -13,7 +13,7 @@
   "LuaScriptState": "",
   "ObjectStates": [
     {
-      "GUID": "675b1d",
+      "GUID": "04bdc4",
       "Name": "Bag",
       "Transform": {
         "posX": -16,
@@ -34,34 +34,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "53dd29",
-          "Name": "Custom_Tile",
-          "Transform": {
-            "posX": 0.0,
-            "posY": 1.5,
-            "posZ": 0.0,
-            "rotX": 0,
-            "rotY": 180,
-            "rotZ": 0,
-            "scaleX": 12.0,
-            "scaleY": 1,
-            "scaleZ": 9.0
-          },
-          "Nickname": "The Rattlecask Cellar",
-          "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-rattlecask-cellar.png",
-            "ImageSecondaryURL": "",
-            "WidthScale": 0,
-            "CustomTile": {
-              "Type": 0,
-              "Thickness": 0.1,
-              "Stackable": false,
-              "Stretch": true
-            }
-          }
-        },
-        {
-          "GUID": "5253a0",
+          "GUID": "43a1de",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -89,7 +62,7 @@
           }
         },
         {
-          "GUID": "e6b790",
+          "GUID": "309a61",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -117,7 +90,7 @@
           }
         },
         {
-          "GUID": "64b4fc",
+          "GUID": "3f43ca",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -145,7 +118,7 @@
           }
         },
         {
-          "GUID": "91c72e",
+          "GUID": "d9b933",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -173,7 +146,7 @@
           }
         },
         {
-          "GUID": "357991",
+          "GUID": "a789ee",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -201,7 +174,7 @@
           }
         },
         {
-          "GUID": "2f10c9",
+          "GUID": "50c1b7",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -229,7 +202,7 @@
           }
         },
         {
-          "GUID": "c09941",
+          "GUID": "8dcdcf",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -257,7 +230,7 @@
           }
         },
         {
-          "GUID": "170c29",
+          "GUID": "2b4e2f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -285,7 +258,7 @@
           }
         },
         {
-          "GUID": "bc506a",
+          "GUID": "def355",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -311,11 +284,38 @@
               "Stackable": false
             }
           }
+        },
+        {
+          "GUID": "a10499",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 12.0,
+            "scaleY": 1,
+            "scaleZ": 9.0
+          },
+          "Nickname": "The Rattlecask Cellar",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-rattlecask-cellar.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
         }
       ]
     },
     {
-      "GUID": "74162c",
+      "GUID": "f41fe1",
       "Name": "Bag",
       "Transform": {
         "posX": -8,
@@ -336,34 +336,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "48b21d",
-          "Name": "Custom_Tile",
-          "Transform": {
-            "posX": 0.0,
-            "posY": 1.5,
-            "posZ": 0.0,
-            "rotX": 0,
-            "rotY": 180,
-            "rotZ": 0,
-            "scaleX": 14.0,
-            "scaleY": 1,
-            "scaleZ": 10.0
-          },
-          "Nickname": "Brasswing Spire Gala",
-          "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-brasswing-spire-gala.png",
-            "ImageSecondaryURL": "",
-            "WidthScale": 0,
-            "CustomTile": {
-              "Type": 0,
-              "Thickness": 0.1,
-              "Stackable": false,
-              "Stretch": true
-            }
-          }
-        },
-        {
-          "GUID": "c5480d",
+          "GUID": "654267",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -391,7 +364,7 @@
           }
         },
         {
-          "GUID": "3688e4",
+          "GUID": "1b056e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -419,7 +392,7 @@
           }
         },
         {
-          "GUID": "4e470a",
+          "GUID": "2a7370",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -447,7 +420,7 @@
           }
         },
         {
-          "GUID": "708119",
+          "GUID": "32a98f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -475,7 +448,7 @@
           }
         },
         {
-          "GUID": "cc74a5",
+          "GUID": "16745c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -503,7 +476,7 @@
           }
         },
         {
-          "GUID": "f57316",
+          "GUID": "a968ac",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -531,7 +504,7 @@
           }
         },
         {
-          "GUID": "33f8d5",
+          "GUID": "fa763f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -559,7 +532,7 @@
           }
         },
         {
-          "GUID": "81237b",
+          "GUID": "642ba5",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -585,11 +558,38 @@
               "Stackable": false
             }
           }
+        },
+        {
+          "GUID": "aecaa2",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 14.0,
+            "scaleY": 1,
+            "scaleZ": 10.0
+          },
+          "Nickname": "Brasswing Spire Gala",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-brasswing-spire-gala.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
         }
       ]
     },
     {
-      "GUID": "bf89aa",
+      "GUID": "a5e371",
       "Name": "Bag",
       "Transform": {
         "posX": 0,
@@ -610,34 +610,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "a7c18c",
-          "Name": "Custom_Tile",
-          "Transform": {
-            "posX": 0.0,
-            "posY": 1.5,
-            "posZ": 0.0,
-            "rotX": 0,
-            "rotY": 180,
-            "rotZ": 0,
-            "scaleX": 13.0,
-            "scaleY": 1,
-            "scaleZ": 11.0
-          },
-          "Nickname": "The Gilded Lantern",
-          "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-gilded-lantern.png",
-            "ImageSecondaryURL": "",
-            "WidthScale": 0,
-            "CustomTile": {
-              "Type": 0,
-              "Thickness": 0.1,
-              "Stackable": false,
-              "Stretch": true
-            }
-          }
-        },
-        {
-          "GUID": "d9998b",
+          "GUID": "19688f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -665,7 +638,7 @@
           }
         },
         {
-          "GUID": "2893be",
+          "GUID": "34e63d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -693,7 +666,7 @@
           }
         },
         {
-          "GUID": "481186",
+          "GUID": "9ca30a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -721,7 +694,7 @@
           }
         },
         {
-          "GUID": "a8fd58",
+          "GUID": "a0fe0b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -749,7 +722,7 @@
           }
         },
         {
-          "GUID": "1aad15",
+          "GUID": "705e73",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -777,7 +750,7 @@
           }
         },
         {
-          "GUID": "6f3462",
+          "GUID": "6cdd78",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -803,11 +776,38 @@
               "Stackable": false
             }
           }
+        },
+        {
+          "GUID": "c189d1",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 13.0,
+            "scaleY": 1,
+            "scaleZ": 11.0
+          },
+          "Nickname": "The Gilded Lantern",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-gilded-lantern.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
         }
       ]
     },
     {
-      "GUID": "e0a143",
+      "GUID": "f5f785",
       "Name": "Bag",
       "Transform": {
         "posX": 8,
@@ -828,34 +828,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "cda1c8",
-          "Name": "Custom_Tile",
-          "Transform": {
-            "posX": 0.0,
-            "posY": 1.5,
-            "posZ": 0.0,
-            "rotX": 0,
-            "rotY": 180,
-            "rotZ": 0,
-            "scaleX": 15.0,
-            "scaleY": 1,
-            "scaleZ": 8.0
-          },
-          "Nickname": "Rooftops of Broadway",
-          "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-rooftops-of-broadway.png",
-            "ImageSecondaryURL": "",
-            "WidthScale": 0,
-            "CustomTile": {
-              "Type": 0,
-              "Thickness": 0.1,
-              "Stackable": false,
-              "Stretch": true
-            }
-          }
-        },
-        {
-          "GUID": "1645ef",
+          "GUID": "6ae7fd",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -883,7 +856,7 @@
           }
         },
         {
-          "GUID": "74ef92",
+          "GUID": "ec6a97",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -911,7 +884,7 @@
           }
         },
         {
-          "GUID": "ae77fa",
+          "GUID": "216ae5",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -939,7 +912,7 @@
           }
         },
         {
-          "GUID": "e60fd6",
+          "GUID": "9c8e60",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -967,7 +940,7 @@
           }
         },
         {
-          "GUID": "a0e64c",
+          "GUID": "f97b84",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -995,7 +968,7 @@
           }
         },
         {
-          "GUID": "a8c5fe",
+          "GUID": "7e1c94",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1023,7 +996,7 @@
           }
         },
         {
-          "GUID": "17a510",
+          "GUID": "bc3490",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1049,11 +1022,38 @@
               "Stackable": false
             }
           }
+        },
+        {
+          "GUID": "873faa",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 15.0,
+            "scaleY": 1,
+            "scaleZ": 8.0
+          },
+          "Nickname": "Rooftops of Broadway",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-rooftops-of-broadway.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
         }
       ]
     },
     {
-      "GUID": "7060e9",
+      "GUID": "c3eb54",
       "Name": "Bag",
       "Transform": {
         "posX": 16,
@@ -1074,34 +1074,7 @@
       },
       "ContainedObjects": [
         {
-          "GUID": "810fda",
-          "Name": "Custom_Tile",
-          "Transform": {
-            "posX": 0.0,
-            "posY": 1.5,
-            "posZ": 0.0,
-            "rotX": 0,
-            "rotY": 180,
-            "rotZ": 0,
-            "scaleX": 15.0,
-            "scaleY": 1,
-            "scaleZ": 12.0
-          },
-          "Nickname": "The Belvedere Theater",
-          "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-belvedere-theater.png",
-            "ImageSecondaryURL": "",
-            "WidthScale": 0,
-            "CustomTile": {
-              "Type": 0,
-              "Thickness": 0.1,
-              "Stackable": false,
-              "Stretch": true
-            }
-          }
-        },
-        {
-          "GUID": "b39ba8",
+          "GUID": "edf4e7",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1129,7 +1102,7 @@
           }
         },
         {
-          "GUID": "4bef75",
+          "GUID": "1e9f05",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1157,7 +1130,7 @@
           }
         },
         {
-          "GUID": "de6670",
+          "GUID": "8bb556",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1185,7 +1158,7 @@
           }
         },
         {
-          "GUID": "f47142",
+          "GUID": "d1c515",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1213,7 +1186,7 @@
           }
         },
         {
-          "GUID": "9f7ddb",
+          "GUID": "0a6943",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1241,7 +1214,7 @@
           }
         },
         {
-          "GUID": "91f690",
+          "GUID": "0ffdeb",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1269,7 +1242,7 @@
           }
         },
         {
-          "GUID": "d5c5bc",
+          "GUID": "94db5d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -1295,11 +1268,38 @@
               "Stackable": false
             }
           }
+        },
+        {
+          "GUID": "90d52d",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0,
+            "rotY": 180,
+            "rotZ": 0,
+            "scaleX": 15.0,
+            "scaleY": 1,
+            "scaleZ": 12.0
+          },
+          "Nickname": "The Belvedere Theater",
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/piddle99/opening-night-tts/main/images/map-the-belvedere-theater.png",
+            "ImageSecondaryURL": "",
+            "WidthScale": 0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.1,
+              "Stackable": false,
+              "Stretch": true
+            }
+          }
         }
       ]
     },
     {
-      "GUID": "275eaf",
+      "GUID": "d13732",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3,
@@ -1327,7 +1327,7 @@
       }
     },
     {
-      "GUID": "096e5c",
+      "GUID": "a95b94",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0,
@@ -1355,7 +1355,7 @@
       }
     },
     {
-      "GUID": "7be171",
+      "GUID": "7174f8",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3,
@@ -1383,7 +1383,7 @@
       }
     },
     {
-      "GUID": "c50b01",
+      "GUID": "611b3d",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 6,
@@ -1411,7 +1411,7 @@
       }
     },
     {
-      "GUID": "3b35f1",
+      "GUID": "ce0775",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1430,7 +1430,7 @@
       }
     },
     {
-      "GUID": "a6c6f9",
+      "GUID": "cfdb75",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1449,7 +1449,7 @@
       }
     },
     {
-      "GUID": "b0a31a",
+      "GUID": "6a23cf",
       "Name": "Counter",
       "Transform": {
         "posX": 24,
@@ -1468,7 +1468,7 @@
       }
     },
     {
-      "GUID": "f762d6",
+      "GUID": "3b0208",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1484,7 +1484,7 @@
       "Nickname": "d4",
       "ContainedObjects": [
         {
-          "GUID": "cd5a12",
+          "GUID": "bab0e4",
           "Name": "Die_4",
           "Transform": {
             "posX": 0.0,
@@ -1501,7 +1501,7 @@
       ]
     },
     {
-      "GUID": "7f2525",
+      "GUID": "d90262",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1517,7 +1517,7 @@
       "Nickname": "d6",
       "ContainedObjects": [
         {
-          "GUID": "44b1ff",
+          "GUID": "934c01",
           "Name": "Die_6",
           "Transform": {
             "posX": 0.0,
@@ -1534,7 +1534,7 @@
       ]
     },
     {
-      "GUID": "f26ee5",
+      "GUID": "38bf4b",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1550,7 +1550,7 @@
       "Nickname": "d8",
       "ContainedObjects": [
         {
-          "GUID": "2eef37",
+          "GUID": "0ea610",
           "Name": "Die_8",
           "Transform": {
             "posX": 0.0,
@@ -1567,7 +1567,7 @@
       ]
     },
     {
-      "GUID": "32b56c",
+      "GUID": "585377",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1583,7 +1583,7 @@
       "Nickname": "d10",
       "ContainedObjects": [
         {
-          "GUID": "17a4ab",
+          "GUID": "33c365",
           "Name": "Die_10",
           "Transform": {
             "posX": 0.0,
@@ -1600,7 +1600,7 @@
       ]
     },
     {
-      "GUID": "66df18",
+      "GUID": "1da54e",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1616,7 +1616,7 @@
       "Nickname": "d12",
       "ContainedObjects": [
         {
-          "GUID": "f5dc6d",
+          "GUID": "4ef172",
           "Name": "Die_12",
           "Transform": {
             "posX": 0.0,
@@ -1633,7 +1633,7 @@
       ]
     },
     {
-      "GUID": "957277",
+      "GUID": "45db28",
       "Name": "Infinite_Bag",
       "Transform": {
         "posX": -24,
@@ -1649,7 +1649,7 @@
       "Nickname": "d20",
       "ContainedObjects": [
         {
-          "GUID": "e0fb70",
+          "GUID": "56d08b",
           "Name": "Die_20",
           "Transform": {
             "posX": 0.0,
@@ -1666,14 +1666,14 @@
       ]
     },
     {
-      "GUID": "1cac64",
+      "GUID": "0d9893",
       "Name": "Notecard",
       "Transform": {
         "posX": 0,
         "posY": 1.5,
         "posZ": -4,
         "rotX": 0,
-        "rotY": 180,
+        "rotY": 0,
         "rotZ": 0,
         "scaleX": 1,
         "scaleY": 1,

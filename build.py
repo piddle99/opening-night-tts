@@ -97,8 +97,8 @@ def url(f):
     return f"{BASE}/images/{f}"
 
 
-def obj(name, x=0.0, z=0.0, s=(1, 1, 1), **kw):
-    t = {"posX": x, "posY": 1.5, "posZ": z, "rotX": 0, "rotY": 180, "rotZ": 0,
+def obj(name, x=0.0, z=0.0, s=(1, 1, 1), rot=180, **kw):
+    t = {"posX": x, "posY": 1.5, "posZ": z, "rotX": 0, "rotY": rot, "rotZ": 0,
          "scaleX": s[0], "scaleY": s[1], "scaleZ": s[2]}
     return {"GUID": f"{random.randrange(16 ** 6):06x}", "Name": name, "Transform": t, **kw}
 
@@ -135,8 +135,9 @@ def main():
         w, h = MAPS[map_name][:2]
         f = f"map-{slug(map_name)}.png"
         draw_map(map_name, IMG / f)
-        contents = [tile(map_name, f, w, h)]
-        contents += [token(n, k, (SRD if k != "npc" else "") + notes) for n, k, notes in cast]
+        # TTS pulls the last item first, so the map goes last
+        contents = [token(n, k, (SRD if k != "npc" else "") + notes) for n, k, notes in cast]
+        contents.append(tile(map_name, f, w, h))
         objs.append(obj("Bag", -16 + i * 8, 14, Nickname=chapter, ColorDiffuse={"r": 0.6, "g": 0.1, "b": 0.15},
                         ContainedObjects=contents))
     objs += [token(f"Hero {i}", "hero", "Rename me to your character.", -6 + i * 3, -12) for i in range(1, 5)]
@@ -145,7 +146,7 @@ def main():
     for i, die in enumerate(["Die_4", "Die_6", "Die_8", "Die_10", "Die_12", "Die_20"]):
         objs.append(obj("Infinite_Bag", -24, 10 - i * 4, Nickname=die.replace("Die_", "d"),
                         ContainedObjects=[obj(die)]))
-    objs.append(obj("Notecard", 0, -4, Nickname="START HERE",
+    objs.append(obj("Notecard", 0, -4, Nickname="START HERE", rot=0,
                     Description="DM: open the Notebook (top menu) and read 'Start Here (DM)'. "
                                 "Each chapter's map and tokens are in the red bags."))
     save = {"SaveName": TITLE, "GameMode": TITLE, "Date": "", "Gravity": 0.5, "PlayArea": 0.5,
@@ -159,7 +160,7 @@ def main():
     text = out.read_text(encoding="utf-8")
     for f in re.findall(r"/images/([\w.-]+)", text):
         assert (IMG / f).exists(), f
-    assert all(b["ContainedObjects"][0]["Name"] == "Custom_Tile" for b in objs[:5])
+    assert all(b["ContainedObjects"][-1]["Name"] == "Custom_Tile" for b in objs[:5])
     print(f"Wrote {out.name}: {len(objs)} table objects, {len(list(IMG.iterdir()))} images, base {BASE}")
 
 
